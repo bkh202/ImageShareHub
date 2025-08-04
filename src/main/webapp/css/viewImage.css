@@ -1,0 +1,92 @@
+/* Root container */
+.image-viewer-container {
+    max-width: 960px;
+    margin: 50px auto;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Wrapper layout */
+.image-display-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Image preview */
+.image-preview img {
+    max-width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Meta section */
+.image-meta h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+/* Meta info grid */
+/* Meta info grid */
+.meta-grid {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 15px 25px;
+    margin-bottom: 30px;
+
+    /* Add background & padding */
+    background-color: rgba(0, 0, 0, 0.4); /* semi-transparent black */
+    padding: 20px;
+    border-radius: 12px;
+}
+
+
+.meta-label {
+    font-weight: 600;
+    color: #eeeeee;  /* updated for better visibility */
+}
+
+.meta-value {
+    color: #ffffff;  /* ensure value is visible on glass background */
+    word-break: break-word;
+}
+
+/* Buttons */
+.image-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border-radius: 12px;
+    border: none;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    background-color: rgb(70, 82, 99);  /* new default background */
+    transition: background-color 0.3s ease-in-out;
+}
+
+.btn-edit {
+    color: white; /* consistent button text color */
+}
+
+.btn:hover {
+    background-color: rgba(128, 128, 128, 1);  /* hover effect */
+}

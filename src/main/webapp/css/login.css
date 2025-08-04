@@ -1,0 +1,115 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #343a40;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container.mtb {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.row {
+    width: 100%;
+}
+
+/* Login Container */
+.upload-section {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.login-container {
+    padding: 20px;
+}
+
+.login-container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #495057;
+    font-size: 14px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+/* Button Styles */
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    margin-top: 8px;
+     background-color: #384452;
+    color: white;
+}
+
+
+/* Links Section */
+.links {
+    margin-top: 15px;
+    font-size: 13px;
+   
+}
+
+/* Footer Positioning */
+footer {
+    background: #f8f9fa;
+    padding: 20px 0;
+    text-align: center;
+    border-top: 1px solid #dee2e6;
+    width: 100%;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 576px) {
+    .container.mtb {
+        padding: 15px;
+    }
+    
+    .upload-section {
+        padding: 15px;
+    }
+    
+    .login-container {
+        padding: 15px;
+    }
+    
+    .login-container h1 {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+}

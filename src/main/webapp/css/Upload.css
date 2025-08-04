@@ -1,0 +1,174 @@
+/* Style2.css - Wider Upload Version */
+
+/* Base Styles */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fa;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Main Content */
+.container.mtb {
+    flex: 1;
+    padding: 30px 15px;
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    min-height: calc(100vh - 150px); /* Adjust based on header/footer height */
+}
+
+/* Wider Upload Section */
+.upload-section {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+    padding: 40px; /* Increased padding */
+    margin: 0 auto;
+    width: 100%;
+    max-width: 800px; /* Increased from 600px to 800px */
+}
+
+.upload-section h2 {
+    color: #2c3e50;
+    font-size: 1.8rem; /* Slightly larger heading */
+    margin-bottom: 1.2rem;
+    text-align: center;
+    font-weight: 600;
+}
+
+.upload-section hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0));
+    margin: 1.8rem 0; /* Slightly more margin */
+}
+
+/* Form Styles */
+.upload-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem; /* Slightly more gap */
+}
+
+.upload-form label {
+    font-size: 1rem; /* Slightly larger label */
+    color: #495057;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+/* File Input */
+.file-input-wrapper {
+    position: relative;
+    border: 2px dashed #adb5bd;
+    border-radius: 6px;
+    background: #f8f9fa;
+    transition: all 0.2s ease;
+    min-height: 180px; /* Slightly taller */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.file-input-wrapper:hover {
+    border-color: #3498db;
+    background: #eaf4fd;
+}
+
+.file-input-wrapper input[type="file"] {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.file-input-label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem; /* More padding */
+    text-align: center;
+    color: #6c757d;
+    font-size: 1rem; /* Slightly larger text */
+}
+
+.file-input-label::before {
+    content: "\f093";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    font-size: 2.2rem; /* Larger icon */
+    color: #adb5bd;
+    margin-bottom: 1rem; /* More margin */
+    display: block;
+}
+
+/* Button */
+.upload-btn {
+    background-color:#384452;
+    color: white;
+    border: none;
+    padding: 12px 24px; /* Slightly larger button */
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    width: 100%;
+}
+
+.upload-btn:hover {
+    background-color: #2980b9;
+}
+
+/* Footer Fix */
+footer {
+    background: #2c3e50;
+    color: white;
+    padding: 20px 0; /* Slightly more padding */
+    text-align: center;
+    margin-top: auto;
+    width: 100%;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .upload-section {
+        max-width: 90%; /* More width on smaller screens */
+        padding: 30px;
+    }
+    
+    .file-input-wrapper {
+        min-height: 150px;
+    }
+}
+
+@media (max-width: 576px) {
+    .container.mtb {
+        padding: 20px 15px;
+        min-height: calc(100vh - 130px);
+    }
+    
+    .upload-section {
+        padding: 25px;
+    }
+    
+    .file-input-wrapper {
+        min-height: 120px;
+    }
+    
+    .file-input-label::before {
+        font-size: 1.8rem;
+    }
+}

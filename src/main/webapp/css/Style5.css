@@ -1,0 +1,132 @@
+/* Style5.css */
+
+/* Overall container spacing */
+.container.mtb {
+  margin-top: 60px;
+  margin-bottom: 40px;
+}
+
+/* Image styling */
+.image-view-container img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Section titles */
+.image-view-container h2 {
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-weight: 600;
+  color: #333;
+}
+
+.share-options h4,
+.direct-link h5 {
+  margin-top: 20px;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+/* Email form inputs */
+.share-options .form-control {
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 4px;
+  padding: 8px 15px;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+  border-color: #004080;
+}
+
+/* Social media buttons */
+.btn-facebook {
+  background-color: #3b5998;
+  color: white;
+  margin-right: 10px;
+}
+
+.btn-facebook:hover {
+  background-color: #2d4373;
+}
+
+.btn-twitter {
+  background-color: #1da1f2;
+  color: white;
+  margin-right: 10px;
+}
+
+.btn-twitter:hover {
+  background-color: #0d95e8;
+}
+
+.btn-whatsapp {
+  background-color: #25d366;
+  color: white;
+  margin-right: 10px;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1ebe5d;
+}
+
+/* Direct link section */
+.direct-link .input-group {
+  max-width: 100%;
+}
+
+.direct-link input {
+  border-radius: 4px 0 0 4px;
+}
+
+.direct-link .btn-secondary {
+  background-color: #6c757d;
+  color: white;
+  border-radius: 0 4px 4px 0;
+  padding: 6px 12px;
+}
+
+.direct-link .btn-secondary:hover {
+  background-color: #5a6268;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .image-view-container {
+    text-align: center;
+  }
+
+  .social-share a {
+    display: inline-block;
+    margin-bottom: 10px;
+  }
+
+  .input-group {
+    flex-direction: column;
+  }
+
+  .input-group .form-control,
+  .input-group-append {
+    width: 100%;
+  }
+
+  .input-group-append button {
+    border-radius: 0 0 4px 4px;
+    margin-top: 5px;
+  }
+}

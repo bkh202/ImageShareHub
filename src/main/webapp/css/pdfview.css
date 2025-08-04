@@ -1,0 +1,94 @@
+@charset "UTF-8";
+
+.pdf-viewer-container {
+	max-width: 1000px;
+	margin: 40px auto;
+	padding: 20px;
+	background-color: #fdfdfd;
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+	border-radius: 12px;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.pdf-display-wrapper {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.pdf-preview {
+	border: 1px solid #ccc;
+	border-radius: 8px;
+	overflow: hidden;
+}
+
+.pdf-meta {
+	background-color: #f8f9fa;
+	padding: 20px;
+	border-radius: 8px;
+}
+
+.pdf-meta h2 {
+	font-size: 24px;
+	margin-bottom: 20px;
+	color: #333;
+}
+
+.meta-grid {
+	display: grid;
+	grid-template-columns: 150px 1fr;
+	row-gap: 12px;
+	column-gap: 10px;
+	margin-bottom: 20px;
+}
+
+.meta-label {
+	font-weight: bold;
+	color: #555;
+}
+
+.meta-value {
+	color: #222;
+}
+
+.pdf-actions {
+	display: flex;
+	gap: 15px;
+}
+
+.pdf-actions .btn {
+	text-decoration: none;
+	padding: 10px 18px;
+	border-radius: 6px;
+	background-color: rgb(70, 82, 99);
+	color: white;
+	transition: background-color 0.3s ease;
+}
+
+.pdf-actions  .btn-enhance {
+	background-color: rgb(70, 82, 99);
+}
+
+.pdf-actions .btn-enhance:hover {
+	background-color: rgb(128, 128, 128);
+}
+
+.pdf-actions .btn-back {
+	background-color: rgb(70, 82, 99);
+}
+
+.pdf-actions .btn-back:hover {
+	background-color: rgb(128, 128, 128);
+}
+.pdf-actions .btn-download {
+	background-color: rgb(70, 82, 99);
+}
+
+.pdf-actions .btn-download:hover {
+	background-color: rgb(128, 128, 128);
+}
+
+
+.pdf-actions i {
+	margin-right: 6px;
+}

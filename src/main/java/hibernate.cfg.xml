@@ -1,0 +1,26 @@
+<hibernate-configuration>
+	<session-factory>
+
+		<!-- Connection settings -->
+		<property name="connection.driver_class">com.mysql.jdbc.Driver</property>
+		<property name="dialect">org.hibernate.dialect.MySQLDialect</property>
+		<property name="connection.url">jdbc:mysql://localhost:3306/asct</property>
+		<property name="connection.username">root</property>
+		<property name="connection.password">arshu@098</property>
+
+		<!-- Show SQL on console -->
+		<property name="show_sql">true</property>
+		<property name="hibernate.transaction.factory_class">
+			org.hibernate.transaction.JDBCTransactionFactory
+		</property>
+		
+		<property name="current_session_context_class">thread</property>
+
+		<!-- ✅ Entity class mapping -->
+		<mapping class="Entity.Hiberenate.User"/>
+		<mapping class="Entity.Hiberenate.PdfFiles"/>
+		<mapping class="Entity.Hiberenate.Videofiles"/>
+		<mapping class="Entity.Hiberenate.files"/>
+
+	</session-factory>
+</hibernate-configuration>

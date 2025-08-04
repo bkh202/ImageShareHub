@@ -1,0 +1,120 @@
+/* terms.css - Styles for Terms and Conditions page */
+
+/* Base Container Styles */
+.container.mtb {
+    padding: 40px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* Content Section Styling */
+.upload-section {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+    padding: 40px;
+    margin-bottom: 30px;
+}
+
+/* Headings */
+.upload-section h1 {
+    color: #2c3e50;
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.upload-section h3 {
+    color: #3498db;
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin: 30px 0 15px;
+}
+
+/* Paragraphs and Text Elements */
+.upload-section p {
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+    color: #555;
+}
+
+.upload-section strong {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+/* Lists */
+.upload-section ul {
+    margin: 0 0 25px 20px;
+    padding: 0;
+    list-style-type: disc;
+}
+
+.upload-section ul li {
+    margin-bottom: 10px;
+    padding-left: 5px;
+    line-height: 1.6;
+}
+
+/* Special Legal Text Sections */
+.upload-section p:has(strong:first-child) {
+    margin-top: 25px;
+    font-style: italic;
+}
+
+/* Footer Styling */
+.terms-footer {
+    margin-top: 50px;
+    padding-top: 25px;
+    border-top: 1px solid #eee;
+    text-align: center;
+    color: #777;
+    font-size: 0.95rem;
+}
+
+.terms-footer p {
+    margin-bottom: 8px;
+    color: inherit;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container.mtb {
+        padding: 20px 0;
+    }
+    
+    .upload-section {
+        padding: 25px;
+    }
+    
+    .upload-section h1 {
+        font-size: 2rem;
+    }
+    
+    .upload-section h3 {
+        font-size: 1.3rem;
+    }
+    
+    .upload-section p {
+        font-size: 1rem;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .container.mtb {
+        padding: 0;
+    }
+    
+    .upload-section {
+        box-shadow: none;
+        padding: 0;
+    }
+    
+    .terms-footer {
+        page-break-before: always;
+    }
+}

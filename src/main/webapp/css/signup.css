@@ -1,0 +1,137 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #343a40;
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+.container.mtb {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    width: 100%;
+}
+
+.row {
+    width: 100%;
+    margin: 0;
+}
+
+/* Compact Signup Container */
+.upload-section {
+    background: #ffffff;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 100%;
+    max-width: 380px;
+    margin: 20px auto;
+}
+
+.signup-container {
+    padding: 10px;
+}
+
+.signup-container h1 {
+    text-align: center;
+    margin: 0 0 15px 0;
+    color: #2c3e50;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* Compact Form Styles */
+.form-group {
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #495057;
+    font-size: 13px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ced4da;
+    border-radius: 3px;
+    font-size: 13px;
+    box-sizing: border-box;
+}
+
+.form-group small {
+    font-size: 11px;
+    color: #6c757d;
+    display: block;
+    margin-top: 3px;
+}
+
+/* Terms Checkbox */
+.terms {
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.terms input[type="checkbox"] {
+    width: auto;
+    margin-right: 6px;
+}
+
+.terms label {
+    font-size: 12px;
+}
+
+/* Button Styles */
+.signup-btn {
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+    margin-top: 8px;
+    background-color: #384452;
+    color: white;
+}
+
+/* Login Link */
+.login-link {
+    margin-top: 12px;
+    font-size: 12px;
+}
+
+/* Fixed Footer */
+footer {
+    background: #f8f9fa;
+    padding: 15px 0;
+    text-align: center;
+    border-top: 1px solid #dee2e6;
+    margin-top: auto;
+    width: 100%;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 480px) {
+    .upload-section {
+        padding: 15px;
+        margin: 10px auto;
+        max-width: 90%;
+    }
+    
+    .signup-container {
+        padding: 5px;
+    }
+    
+    .signup-container h1 {
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+}
